@@ -1,0 +1,11 @@
+{
+  "name": "Your Frame's Cool Name",
+  "description": "A description of what your Frame does.",
+  "iconUrl": "https://GM-Miniapp.vercel.app/icon.png", 
+  "url": "https://GM-Miniapp.vercel.app/",
+  "account": "0x4e481F60395683a0457EeAcEeD761F78924b97cf", 
+  "action": {
+    "type": "post"
+  }
+
+}
